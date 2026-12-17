@@ -1,0 +1,27 @@
+* { box-sizing: border-box; margin: 0; }
+
+body {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+    color: #22303c;
+    font: 1.05rem/1.6 system-ui, "Segoe UI", sans-serif;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 0;
+    border-bottom: 3px solid #1d5c63;
+}
+
+.logo { font-size: 1.8rem; color: #1d5c63; }
+nav { display: flex; gap: 20px; }
+a { color: #1d5c63; }
+main { padding: 48px 0; }
+h1 { margin-bottom: 16px; line-height: 1.2; }
+p { max-width: 65ch; margin-bottom: 14px; }
+footer { padding: 20px 0; border-top: 1px solid #ccd5da; font-size: 0.9rem; }
